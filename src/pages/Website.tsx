@@ -36,6 +36,7 @@ const Website: React.FC = () => {
         <MessageSection />
         <a href="https://drive.google.com/drive/folders/1i3e80iRSb3rC0q4xB9QneZFjegsRSCg_?usp=sharing" target="_blank" rel="noopener noreferrer">
         t</a>
+        <a href="https://docs.google.com/document/d/1eKiYoANOTBJzuT5rV8UeO77vrum7-ZYh8PawuBOeBVQ/edit?usp=sharing" target="_blank" rel="noopener noreferrer">D</a>
       </main>
 
       {/* Footer */}
