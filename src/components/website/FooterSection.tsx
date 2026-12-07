@@ -145,6 +145,27 @@ const FooterSection: React.FC = () => {
             </motion.div>
           </Link>
 
+          {/* Special link to this year's cosmic garden */}
+          <Link to="/garden" style={{ textDecoration: 'none' }}>
+            <motion.div
+              whileHover={{ scale: 1.05 }}
+              style={{
+                padding: '0.75rem 1.5rem',
+                background: 'rgba(162, 89, 255, 0.15)',
+                border: '1px solid #8a5cd6',
+                borderRadius: '30px',
+                color: '#7a4cc6',
+                fontSize: '0.9rem',
+                display: 'flex',
+                alignItems: 'center',
+                gap: '0.5rem',
+              }}
+            >
+              <span>🌸</span>
+              Walk through the Cosmic Garden
+            </motion.div>
+          </Link>
+
           {/* Back to top */}
           <motion.button
             whileHover={{ scale: 1.1, y: -3 }}

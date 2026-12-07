@@ -127,12 +127,19 @@ const HeroSection: React.FC = () => {
         }} />
       </motion.div>
 
-      {/* Birthday Gallery Button */}
+      {/* Birthday Gallery + Cosmic Garden Buttons */}
       <motion.div
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 2.8, duration: 0.8 }}
-        style={{ marginTop: '2rem' }}
+        style={{
+          marginTop: '2rem',
+          display: 'flex',
+          flexWrap: 'wrap',
+          justifyContent: 'center',
+          gap: '1rem',
+          padding: '0 1rem',
+        }}
       >
         <Link to="/gallery" style={{ textDecoration: 'none' }}>
           <motion.div
@@ -158,6 +165,32 @@ const HeroSection: React.FC = () => {
             <span>🎂</span>
             <span>Birthday Gallery</span>
             <span>📖</span>
+          </motion.div>
+        </Link>
+        <Link to="/garden" style={{ textDecoration: 'none' }}>
+          <motion.div
+            whileHover={{
+              scale: 1.05,
+              boxShadow: '0 0 30px rgba(162, 89, 255, 0.55)',
+            }}
+            whileTap={{ scale: 0.98 }}
+            style={{
+              padding: '1rem 2rem',
+              background: 'linear-gradient(135deg, #6a3fb5, #a259ff 55%, #2fb8c8)',
+              borderRadius: '50px',
+              color: '#ffffff',
+              fontSize: '1.1rem',
+              fontFamily: websiteTheme.fonts.serif,
+              display: 'flex',
+              alignItems: 'center',
+              gap: '0.5rem',
+              boxShadow: '0 4px 20px rgba(162, 89, 255, 0.35)',
+              cursor: 'pointer',
+            }}
+          >
+            <span>🌸</span>
+            <span>The Cosmic Garden</span>
+            <span>✨</span>
           </motion.div>
         </Link>
       </motion.div>
